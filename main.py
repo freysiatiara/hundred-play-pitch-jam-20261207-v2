@@ -16,10 +16,16 @@ Why replay: Each run misprints a new world from a hundred typos, and every typo 
 WORDS = len(PITCH.split())
 
 
-def main() -> None:
+def _validate_pitch() -> None:
+    """Check the pitch against the competition limits (1-800 chars,
+    at most 120 words, exactly four lines)."""
     assert 1 <= len(PITCH) <= 800, "pitch must be 1-800 characters"
     assert WORDS <= 120, "pitch must be at most 120 words"
     assert len(PITCH.splitlines()) == 4, "pitch must be exactly four lines"
+
+
+def main() -> None:
+    _validate_pitch()
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:

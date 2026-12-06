@@ -1,6 +1,8 @@
-# The Proofreader — The Hundred-Play Pitch Jam
+# hundred-play-pitch-jam-20261207-v2
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![bounty](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/freysiatiara/hundred-play-pitch-jam-20261207-v2/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/freysiatiara/hundred-play-pitch-jam-20261207-v2/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
 Entry for [The Hundred-Play Pitch Jam](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) — a four-line pitch for an original game, judged on replayability first, then originality, clarity and buildability.
 
